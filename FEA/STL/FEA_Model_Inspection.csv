@@ -1,0 +1,4 @@
+Concept,Blender object,Triangles,Volume mm3,Nonmanifold edges,Boundary edges,Degenerate faces,Connected components
+Concept_A_Hexagonal_Tabs,Cranial_Implant_v09B_Six_Tabs,724,552.18,0,0,0,4
+Concept_B_Hexagonal_Flange,V15_Integrated_Implant,32506,18684.9,255,0,0,1
+Concept_C_Anatomical_V17,V17_Raised_Flange_Candidate,32124,23013.9,0,0,0,1
