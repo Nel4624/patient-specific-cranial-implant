@@ -1,12 +1,25 @@
 # Patient-Specific Cranial Implant | Engineering Design Study
 
-**Status (15 December 2026):** Final CAD in progress. Three final concepts defined. Material and manufacturing route recommended. FEA planned, not yet run. PLA implant prototype printed.
+**Status (16 December 2026):** Internship report submitted 15 December (V17). Post-submission refinement has reached V30C. Blender geometry screening passed; perforated STL export screening remains unresolved. FEA results pending. PLA prototype printed earlier.
 **Start:** 24 November 2026
 **Challenge:** Personalised Surgery Internship Challenge 3, patient-specific cranioplasty after a motorcycle accident and later brain surgery.
 
 > Academic engineering design exercise. No design here is clinically validated or suitable for implantation.
 
-## Final concepts
+## Submission versus subsequent development
+
+The original submission is preserved as the V17-stage study. Subsequent work reconstructed the anatomical contour, developed a reinforced locating rim, screened clearance and insertion, and introduced 116 graded circular perforations.
+
+| Current design | Estimated titanium mass | Status |
+|---|---:|---|
+| V29 solid baseline | 145.12 g | STL screening passed |
+| V30C perforated | 121.11 g | Blender screening passed; STL screening pending repair |
+
+V30C reduces volume by 16.54% relative to V29. Mechanical performance and clinical suitability are not established.
+
+[Detailed post-submission development and verification log](docs/12_post_submission_development_2026-12-16.md)
+
+## Original submission concepts
 | Concept | Shell | Peripheral interface |
 |---|---|---|
 | A | Hexagonal perforations | Discrete fixation tabs |
@@ -64,8 +77,7 @@ Data: [analysis/shell_pattern_volumes.csv](analysis/shell_pattern_volumes.csv). 
 - **GitHub:** Documentation, scripts, anatomy, CAD, FEA and prototype files.
 
 ## Next steps
-1. Finish final CAD for A, B and C and record final volumes.
-2. Measure surface deviation against the original skull mesh at the defect rim.
-3. Run the comparative FEA in docs/07_FEA_plan.md.
-4. Photograph the printed implant seated in the printed skull.
-5. Update scores and confirm the selected concept.
+1. Resolve perforated STL round-trip defects and archive both verified exports.
+2. Compare V29 and V30C with equivalent FEA conditions and mesh convergence checks.
+3. Verify actual ligament and regional thickness, and investigate fixation/contact mechanics.
+4. Archive local scripts, reports, screenshots and prototype evidence separately from the submitted report.
