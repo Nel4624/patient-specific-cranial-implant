@@ -1,53 +1,71 @@
 # Patient-Specific Cranial Implant | Engineering Design Study
 
-**Status:** Concept development and anatomical preprocessing  
-**Start:** 24 November 2026  
-**Primary objective:** Evaluate patient-specific cranial implant concepts for mechanical protection, anatomical restoration, stable fixation and patient-centred outcomes.
+**Status (15 December 2026):** Final CAD in progress. Three final concepts defined. Material and manufacturing route recommended. FEA planned, not yet run. PLA implant prototype printed.
+**Start:** 24 November 2026
+**Challenge:** Personalised Surgery Internship Challenge 3, patient-specific cranioplasty after a motorcycle accident and later brain surgery.
 
-> Educational internship design challenge. No implant design here is clinically approved, validated for implantation, or suitable for patient use.
+> Academic engineering design exercise. No design here is clinically validated or suitable for implantation.
+
+## Final concepts
+| Concept | Shell | Peripheral interface |
+|---|---|---|
+| A | Hexagonal perforations | Discrete fixation tabs |
+| B | Hexagonal perforations | Continuous peripheral flange |
+| C | Python-scripted rounded perforations with variable density | Integrated solid peripheral rim |
+
+Provisional ranking: C, then B, then A. This will be updated with FEA results.
+
+## Recommended material and process
+Ti-6Al-4V ELI made by laser powder bed fusion to ASTM F3001, then hot isostatic pressing, machining of screw seats and surface finishing. PEEK machined to ASTM F2026 is the alternative if post-operative imaging is the top priority.
+
+## Shell pattern study (preliminary CAD volumes)
+| Pattern | Volume (mm³) | Reduction vs solid |
+|---|---:|---:|
+| Solid | 21,022.79 | baseline |
+| Perforated | 19,344.30 | 8.0% |
+| Triangular | 18,336.39 | 12.8% |
+| Rectangular | 15,347.80 | 27.0% |
+| Hexagonal | 13,828.47 | 34.2% |
+| Fine lattice | 13,518.23 | 35.7% |
+
+Data: [analysis/shell_pattern_volumes.csv](analysis/shell_pattern_volumes.csv). Hexagonal was carried forward: nearly the same saving as the fine lattice with fewer, wider ligaments.
 
 ## Design methodology
-1. Clarify clinical problem, stakeholders, constraints and available anatomy.
-2. Research cranioplasty, skull anatomy, fixation systems, biomaterials and regulatory considerations.
-3. Define measurable requirements and evidence sources.
-4. Perform morphological analysis and generate concepts.
-5. Conduct qualitative pros/cons assessment; apply hard safety/feasibility gates and a weighted decision matrix.
-6. Select **three concepts** for detailed CAD and controlled comparative FEA.
-7. Validate geometry, test modelling assumptions and perform FEA convergence checks.
-8. Compare results, select and refine a concept, and produce a non-clinical physical prototype.
-9. Compile a traceable engineering report and presentation.
-
-## Current concept directions
-- Overlapping peripheral lip with a solid or perforated shell.
-- Overlapping lip with an optimised lattice shell.
-- Flush-fit shell with discrete fixation tabs as an alternative interface.
-
-**No concept or material has yet been validated or formally selected.** Titanium alloy and medical-grade PEEK are candidates pending evidence review.
+1. Clarify clinical problem, stakeholders, constraints and anatomy.
+2. Research cranioplasty materials, fixation, standards and published FEA.
+3. Define measurable requirements and verification routes.
+4. Morphological analysis and concept generation.
+5. Safety gates, then weighted decision matrices for material and concept.
+6. Final concepts A, B and C in Blender.
+7. Comparative FEA with convergence and sensitivity checks.
+8. Fit check with printed prototypes; propose mechanical validation.
+9. Engineering report and presentation.
 
 ## Project documentation
-- [Project brief and requirements](docs/01_design_requirements.md)
+- [Requirements](docs/01_design_requirements.md)
 - [Morphological analysis](docs/02_morphological_analysis.md)
 - [Concept trade-offs](docs/03_concept_tradeoffs.md)
-- [Concept selection methodology](docs/04_concept_selection.md)
+- [Concept selection method](docs/04_concept_selection.md)
 - [Materials and manufacturing](docs/05_materials_manufacturing.md)
-- [CAD and geometry processing](docs/06_CAD_workflow.md)
+- [CAD workflow](docs/06_CAD_workflow.md)
 - [FEA plan](docs/07_FEA_plan.md)
-- [Research log](docs/08_research_log.md)
-- [Design decision log](docs/09_decision_log.md)
-- [Reporting structure](report/README.md)
-- [Local data handling](DATA_HANDLING.md)
+- [Research log with references](docs/08_research_log.md)
+- [Decision log](docs/09_decision_log.md)
+- [Mesh optimisation](docs/mesh_optimisation_2026-11-27.md)
+- [Fixation variants](docs/10_fixation_variants_2026-12-15.md)
+- [Submission design log](docs/10_submission_design_log_2026-12-15.md)
+- [Final concepts and volumes](docs/11_final_concepts_2026-12-15.md)
+- [Report structure](report/README.md)
+- [Data handling](DATA_HANDLING.md)
 
 ## Cross-computer workflow
-- **MacBook:** Blender, skull geometry inspection, mesh simplification, reconstruction and quality checks.
-- **Lenovo:** SolidWorks, parametric/surface modelling, implant design and available FEA.
-- **GitHub:** Text documentation, scripts, task tracking and non-confidential results.
-- **Approved local transfer:** Original patient-specific STL, derived anatomy, CAD, FEA binary files and prototype exports.
+- **MacBook:** Blender, skull geometry, mesh simplification, reconstruction and checks.
+- **Lenovo:** SolidWorks, CAD and FEA.
+- **GitHub:** Documentation, scripts, anatomy, CAD, FEA and prototype files.
 
-Do not add patient-specific files to this repository or cloud sync without explicit permission from the challenge provider.
-
-## Milestones
-1. Inspect original anatomy and confirm model units, topology and defect location.
-2. Construct a simplified representation while quantifying geometric deviation.
-3. Confirm a credible SolidWorks-compatible CAD/FEA workflow.
-4. Reconstruct target contour and prototype the interface.
-5. Compare shortlisted designs through supported simulations and document limitations.
+## Next steps
+1. Finish final CAD for A, B and C and record final volumes.
+2. Measure surface deviation against the original skull mesh at the defect rim.
+3. Run the comparative FEA in docs/07_FEA_plan.md.
+4. Photograph the printed implant seated in the printed skull.
+5. Update scores and confirm the selected concept.

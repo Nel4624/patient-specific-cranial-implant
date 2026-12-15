@@ -31,3 +31,5 @@
 3. E: Flush shell with discrete tabs, potentially perforated.
 
 Use A (solid continuous lip) as a structural baseline if time allows. The shortlist must be reassessed after geometry inspection, literature review and design constraints.
+
+**Update 15 December 2026:** This shortlist has been superseded by final concepts A (hexagonal + tabs), B (hexagonal + flange) and C (scripted rounded graded perforations + solid rim). See [11_final_concepts_2026-12-15.md](11_final_concepts_2026-12-15.md).

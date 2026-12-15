@@ -1,5 +1,3 @@
 # Analysis outputs
 
-Commit **text-only, non-confidential summaries** and methodology here.
-
-Do not commit native FEA result files, patient-specific geometry or identifying screenshots. Keep raw outputs in approved local storage.
+Commit FEA summaries, methodology, result tables, contour plots and native result files here. Keep files under 100 MB or use Git LFS.

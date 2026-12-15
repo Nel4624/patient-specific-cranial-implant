@@ -4,7 +4,7 @@
 1. Keep supplied anatomical STL unchanged; use a duplicate for all operations.
 2. Confirm units and scale: STL does not encode units reliably.
 3. Document orientation, topology, open edges, non-manifold elements and defect boundary.
-4. Measure bounding box and relevant anatomy; capture private screenshots.
+4. Measure bounding box and relevant anatomy; capture screenshots.
 5. Test decimation at multiple ratios using copies only.
 6. Quantify approximation error in **millimetres**, especially at the defect edge and fixation regions. A 90% triangle reduction is not automatically 90% loss of accuracy.
 

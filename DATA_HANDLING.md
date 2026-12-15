@@ -1,11 +1,8 @@
-# Confidentiality and data handling
+# Data handling
 
-The cranial STL and challenge documents were supplied for an internship assessment. Their permissions and de-identification status have **not been independently verified**.
+This repository is public. The designer has confirmed that the supplied skull geometry and challenge files are not private, so anatomy, CAD, FEA and prototype files can be committed here.
 
-- Do not commit original anatomy, modified patient-specific anatomy, reconstructive implant geometry, CAD, screenshots showing identifying information, or supplied challenge documents to GitHub without explicit permission.
-- Keep the repository private; privacy alone does not constitute authorization to upload.
-- Keep anatomical files and native CAD/FEA results in an approved local or encrypted transfer location.
-- Git ignores common CAD/medical formats, but **.gitignore is not a security boundary**. Check `git status` and staged files before every commit.
-- Do not include patient names, birth dates, clinical identifiers or embedded DICOM metadata in documents or commit messages.
-- Do not publish the repository or portfolio work until disclosure/IP permission has been obtained.
-- Derived outputs remain subject to the same access restrictions as the original anatomical data.
+- Keep the original supplied STL unchanged. Work on copies.
+- Name derived files with a version number, for example `Cranial_Implant_Hexagonal_v06.stl`.
+- GitHub rejects single files over 100 MB. Use Git LFS or a release attachment for anything larger.
+- Blender autosave backups (`*.blend1`, `*.blend2`) are ignored to keep the history clean.

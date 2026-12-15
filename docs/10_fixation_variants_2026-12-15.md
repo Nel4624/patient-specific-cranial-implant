@@ -29,4 +29,4 @@
 5. Choose one provisional fixation variant for the internship report; capture annotated front, side and section views and note that tab design is preliminary.
 
 ## Data policy
-Keep patient-specific STL, reconstructed implant geometry and identifying/anatomical screenshots local unless the provider has explicitly authorized public sharing. The connected repository is public. The local evidence folder previously set up was excluded via `.git/info/exclude` and is not yet committed.
+The repository is public and the supplied geometry is not private, so STL, Blender files and screenshots can be committed. See DATA_HANDLING.md.

@@ -10,7 +10,12 @@
 | 2026-11-24 | Use morphological analysis then shortlist three | Structured concept evaluation | Planned | Formal concept scoring |
 | 2026-11-24 | Blender (Mac) → SolidWorks (Lenovo) | Anatomical mesh vs CAD/FEA strengths | Planned | Verify file transfer workflow |
 | 2026-11-24 | Preserve original STL and quantitatively validate simplification | Avoid loss of anatomical fit | Planned | Deviation testing |
-| 2026-11-24 | GitHub for documentation only until data approval | Protect supplied patient-specific data | Active constraint | Confirm challenge provider permission |
+| 2026-11-24 | GitHub for documentation only until data approval | Protect supplied patient-specific data | Superseded 2026-12-15 | — |
+| 2026-11-27 | Decimate working skull mesh to ratio 0.25 | 65,136 triangles vs 260,546; bounding box unchanged | Provisional | Surface deviation vs original at defect rim |
+| 2026-12-15 | Select hexagonal pattern over fine lattice | 34.2% vs 35.7% volume reduction; fewer, wider ligaments | Selected | FEA stress at ligaments |
+| 2026-12-15 | Final concepts A (hex + tabs), B (hex + flange), C (scripted rounded graded holes + solid rim) | Tests interface (A vs B) and shell pattern (B vs C) separately | Shortlist | Comparative FEA |
+| 2026-12-15 | Recommend Ti-6Al-4V ELI by LPBF to ASTM F3001 with HIP | Stiffness of a thin perforated shell; weighted score 81 vs PEEK 69 vs PMMA 58 | Recommended | Sensitivity: PEEK wins if imaging is top priority |
+| 2026-12-15 | Repository and supplied geometry treated as public | Designer confirmed no data is private | Active | — |
 
 ## Change control
 Update the log whenever a new concept is chosen, geometry is altered, a research finding changes a decision, or analysis disproves an assumption. Cite measured evidence rather than retrospectively inventing rationale.

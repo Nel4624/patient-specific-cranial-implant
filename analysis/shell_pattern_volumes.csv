@@ -1,0 +1,7 @@
+pattern,volume_mm3,reduction_vs_solid_percent,mass_ti6al4v_g,mass_peek_g,mass_pmma_g
+Solid,21022.79,0.0,93.1,27.3,25.0
+Perforated,19344.30,8.0,85.7,25.1,23.0
+Triangular,18336.39,12.8,81.2,23.8,21.8
+Rectangular,15347.80,27.0,68.0,20.0,18.3
+Hexagonal,13828.47,34.2,61.3,18.0,16.5
+Fine lattice,13518.23,35.7,59.9,17.6,16.1

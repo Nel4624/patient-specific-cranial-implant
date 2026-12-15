@@ -20,7 +20,9 @@
 | Thermal conductivity | ~6–7 W/m·K | ~0.25 W/m·K |
 | Trade-off | High stiffness; metal AM lattices | Lower stiffness; potential larger inward deflection |
 
-**No PMMA concept is pursued in the present comparison** at the designer's request.
+PMMA is compared as a candidate material in the report but no PMMA concept is pursued.
+
+**Recommendation (15 December 2026):** Ti-6Al-4V ELI by laser powder bed fusion to ASTM F3001, with stress relief, HIP, machining of screw seats and surface finishing. Weighted material score: Ti 81, PEEK 69, PMMA 58. PEEK scores higher if imaging compatibility is weighted as the top priority.
 
 ## Manufacturing notes
 - Metal patient-specific lattices may be made by powder bed fusion, followed by process validation and finishing.
