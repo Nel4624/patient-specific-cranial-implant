@@ -19,6 +19,8 @@
 | 2026-12-15 | Concept C V16: scripted staggered circular holes, 8 mm pitch, 5 mm centre and 3.2 mm edge holes, 4 mm rim, 139 holes | Lower stress concentration than hexagons; graded density | Superseded by V16B | 16,440.28 mm³, 21.80% reduction; clean topology |
 | 2026-12-15 | Concept C V16B: inset body plus overlapping stepped flange | V16 lacked edge overlap for screws | Fails fit check | Flange intersects skull: 894 of 10,578 faces, 19.46% of face area; volume 19,739.50 mm³ (+20.07% vs V16) |
 | 2026-12-15 | Concept C kept shortlisted, not selected | Measured flange interference | Active | V16C flange re-fit to outer skull surface, then recheck |
+| 2026-12-15 | Reject V16C (V16B with outward vertex displacement, max 2.550 mm) | Intersections 3,432 to 0, but volume fell 21.60% to 15,476.48 mm³; 5th percentile thickness 0.192 mm; 15.39% of samples below 1 mm | Rejected | Removing intersections alone is not enough for acceptance |
+| 2026-12-15 | V16D: rebuild flange from V16 with upper and lower surfaces generated together | Set thickness by construction; targets 1.5 mm flange, 5 mm width, 0.3 mm clearance | Planned | Thickness, interference and topology checks |
 
 ## Change control
 Update the log whenever a new concept is chosen, geometry is altered, a research finding changes a decision, or analysis disproves an assumption. Cite measured evidence rather than retrospectively inventing rationale.

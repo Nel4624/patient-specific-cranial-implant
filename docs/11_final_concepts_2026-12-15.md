@@ -41,11 +41,14 @@ The C–B gap is within the uncertainty of the method. Replace the protection, l
 |---|---|---:|---:|---|
 | V16 | Scripted staggered circular holes, 8 mm pitch, 5 mm centre and 3.2 mm edge, 4 mm rim, 139 holes (88 large, 51 small) | 16,440.28 | 21.80% | Too little edge overlap for fixation |
 | V16B | V16 body inset in defect plus overlapping stepped flange | 19,739.50 | 6.10% | Flange intersects skull |
-| V16C | Flange re-fitted to outer skull surface | TBD | TBD | In progress, not validated |
+| V16C | V16B with outward vertex displacement (max 2.550 mm) | 15,476.48 | 26.38% | Rejected: 0 intersections but flange thinned (5th pct 0.192 mm) |
+| V16D | V16 body plus flange with upper and lower surfaces built together | TBD | TBD | Planned |
 
 V16B interference (BVH surface intersection test): 3,432 intersection pairs, 894 of 10,578 faces affected, 5,305.87 of 27,264.91 mm² face area (19.46%). This is a screening metric, not penetration depth or interference volume. Topology passed: 0 non-manifold edges, 0 boundary edges, 1 component.
 
-Concept C is shortlisted, not selected, until V16C passes the fit check.
+Thickness check (inward-normal rays): median 2.000 mm for V16, V16B and V16C; 5th percentile 1.562, 1.279 and 0.192 mm; samples below 1 mm 3.25%, 3.00% and 15.39%; degenerate faces 0, 56 and 30. Approximate, not a certified minimum wall thickness.
+
+Concept C is shortlisted, not selected, until V16D passes the fit and thickness checks.
 
 ## Still to record
 - Final volumes and masses of A, B and C
