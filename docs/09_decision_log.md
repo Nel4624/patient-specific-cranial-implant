@@ -16,6 +16,9 @@
 | 2026-12-15 | Final concepts A (hex + tabs), B (hex + flange), C (scripted rounded graded holes + solid rim) | Tests interface (A vs B) and shell pattern (B vs C) separately | Shortlist | Comparative FEA |
 | 2026-12-15 | Recommend Ti-6Al-4V ELI by LPBF to ASTM F3001 with HIP | Stiffness of a thin perforated shell; weighted score 81 vs PEEK 69 vs PMMA 58 | Recommended | Sensitivity: PEEK wins if imaging is top priority |
 | 2026-12-15 | Repository and supplied geometry treated as public | Designer confirmed no data is private | Active | — |
+| 2026-12-15 | Concept C V16: scripted staggered circular holes, 8 mm pitch, 5 mm centre and 3.2 mm edge holes, 4 mm rim, 139 holes | Lower stress concentration than hexagons; graded density | Superseded by V16B | 16,440.28 mm³, 21.80% reduction; clean topology |
+| 2026-12-15 | Concept C V16B: inset body plus overlapping stepped flange | V16 lacked edge overlap for screws | Fails fit check | Flange intersects skull: 894 of 10,578 faces, 19.46% of face area; volume 19,739.50 mm³ (+20.07% vs V16) |
+| 2026-12-15 | Concept C kept shortlisted, not selected | Measured flange interference | Active | V16C flange re-fit to outer skull surface, then recheck |
 
 ## Change control
 Update the log whenever a new concept is chosen, geometry is altered, a research finding changes a decision, or analysis disproves an assumption. Cite measured evidence rather than retrospectively inventing rationale.

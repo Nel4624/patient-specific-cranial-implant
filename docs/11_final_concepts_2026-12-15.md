@@ -36,6 +36,17 @@ Weights from docs/04_concept_selection.md. Scores are qualitative until FEA is r
 
 The C–B gap is within the uncertainty of the method. Replace the protection, load distribution and fixation scores with FEA-based scores once available.
 
+## Concept C development
+| Version | Change | Volume (mm³) | Reduction vs solid | Status |
+|---|---|---:|---:|---|
+| V16 | Scripted staggered circular holes, 8 mm pitch, 5 mm centre and 3.2 mm edge, 4 mm rim, 139 holes (88 large, 51 small) | 16,440.28 | 21.80% | Too little edge overlap for fixation |
+| V16B | V16 body inset in defect plus overlapping stepped flange | 19,739.50 | 6.10% | Flange intersects skull |
+| V16C | Flange re-fitted to outer skull surface | TBD | TBD | In progress, not validated |
+
+V16B interference (BVH surface intersection test): 3,432 intersection pairs, 894 of 10,578 faces affected, 5,305.87 of 27,264.91 mm² face area (19.46%). This is a screening metric, not penetration depth or interference volume. Topology passed: 0 non-manifold edges, 0 boundary edges, 1 component.
+
+Concept C is shortlisted, not selected, until V16C passes the fit check.
+
 ## Still to record
 - Final volumes and masses of A, B and C
 - Shell thickness, hole or hexagon size, minimum ligament width
