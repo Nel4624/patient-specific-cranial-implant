@@ -1,12 +1,27 @@
 # Patient-Specific Cranial Implant | Engineering Design Study
 
-**Status (16 December 2026):** Internship report submitted 15 December (V17). Post-submission refinement has reached V30C. Blender geometry screening passed; perforated STL export screening remains unresolved. FEA results pending. PLA prototype printed earlier.
-**Start:** 24 November 2026
-**Challenge:** Personalised Surgery Internship Challenge 3, patient-specific cranioplasty after a motorcycle accident and later brain surgery.
+I originally started this project for the Personalised Surgery Internship Challenge 3 in November 2026. The objective was to design a patient-specific cranioplasty implant that restores anatomical contour while balancing fit, fixation, structural performance and material efficiency.
+
+I submitted my initial design (V17) on 15 December 2026. Although the submission deadline had passed, I continued developing the implant independently, refining its geometry, investigating alternative interfaces, quantifying fit and movement, and developing a graded perforation pattern. The subsequent work is documented here as an ongoing engineering project, separate from the original submission.
+
+**Current status (16 December 2026):** V30C geometry screening passed in Blender. Comparative finite element analysis (FEA) is underway, beginning with the V29 solid baseline in SimScale. The perforated STL requires further export repair before simulation. No completed solver results are available yet.
 
 > Academic engineering design exercise. No design here is clinically validated or suitable for implantation.
 
-## Submission versus subsequent development
+## Development highlights
+
+| Metric | Result |
+|---|---:|
+| Detected skull overlap pairs, V17 to V30C | 2,297 to 0 |
+| V29 central shell median sampled thickness | 2.489 mm |
+| V29 sampled insertion poses without detected obstruction | 81/81 |
+| V30C clear perforation centre axes | 116/116 |
+| V30C volume reduction relative to V29 | 16.54% |
+| Estimated titanium mass, V29 to V30C | 145.12 to 121.11 g |
+
+Overlap counts are mesh-dependent screening metrics. Insertion and clearance tests do not establish mechanical fixation strength. FEA and physical validation remain separate requirements.
+
+## Current designs
 
 The original submission is preserved as the V17-stage study. Subsequent work reconstructed the anatomical contour, developed a reinforced locating rim, screened clearance and insertion, and introduced 116 graded circular perforations.
 
@@ -71,7 +86,7 @@ Data: [analysis/shell_pattern_volumes.csv](analysis/shell_pattern_volumes.csv). 
 - [Report structure](report/README.md)
 - [Data handling](DATA_HANDLING.md)
 
-## Cross-computer workflow
+## Development tools and workflow
 - **MacBook:** Blender, skull geometry, mesh simplification, reconstruction and checks.
 - **Lenovo:** SolidWorks, CAD and FEA.
 - **GitHub:** Documentation, scripts, anatomy, CAD, FEA and prototype files.
