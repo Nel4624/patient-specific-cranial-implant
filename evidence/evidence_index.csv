@@ -1,0 +1,24 @@
+filename,original_filename,description,category
+01_hexagonal_implant_isolated.webp,Screenshot 2026-12-15 at 6.36.46 pm.webp,hexagonal implant isolated,engineering_evidence
+02_anatomical_fit_view_01.webp,Screenshot 2026-12-15 at 6.37.21 pm.webp,anatomical fit view 01,engineering_evidence
+03_anatomical_fit_view_02.webp,Screenshot 2026-12-15 at 6.38.07 pm.webp,anatomical fit view 02,engineering_evidence
+04_anatomical_fit_view_03.webp,Screenshot 2026-12-15 at 6.38.17 pm.webp,anatomical fit view 03,engineering_evidence
+05_anatomical_fit_view_04.webp,Screenshot 2026-12-15 at 6.38.24 pm.webp,anatomical fit view 04,engineering_evidence
+06_stl_export_dialog.webp,Screenshot 2026-12-15 at 7.01.39 pm.webp,stl export dialog,engineering_evidence
+07_anatomical_fit_right_orthographic.webp,Screenshot 2026-12-15 at 7.02.43 pm.webp,anatomical fit right orthographic,engineering_evidence
+08_anatomical_fit_oblique.webp,Screenshot 2026-12-15 at 7.02.58 pm.webp,anatomical fit oblique,engineering_evidence
+09_stl_surface_faceting.webp,Screenshot 2026-12-15 at 7.08.19 pm.webp,stl surface faceting,engineering_evidence
+10_perimeter_spike_detail.webp,Screenshot 2026-12-15 at 7.08.39 pm.webp,perimeter spike detail,engineering_evidence
+11_reference_mesh_repair_instructions.webp,Screenshot 2026-12-15 at 7.16.46 pm (2).webp,reference mesh repair instructions,reference
+12_print_mesh_edit_mode.webp,Screenshot 2026-12-15 at 7.16.46 pm.webp,print mesh edit mode,engineering_evidence
+13_reference_vertex_smoothing_instructions.webp,Screenshot 2026-12-15 at 7.21.38 pm (2).webp,reference vertex smoothing instructions,reference
+14_perimeter_mesh_closeup.webp,Screenshot 2026-12-15 at 7.21.38 pm.webp,perimeter mesh closeup,engineering_evidence
+15_non_manifold_check_zero_selected.webp,Screenshot 2026-12-15 at 7.29.27 pm.webp,non manifold check zero selected,engineering_evidence
+16_reference_print_settings.webp,Screenshot 2026-12-15 at 7.33.37 pm (2).webp,reference print settings,reference
+17_slicer_floating_regions_warning.webp,Screenshot 2026-12-15 at 7.33.37 pm.webp,slicer floating regions warning,engineering_evidence
+18_implant_slice_baseline_3h16m.webp,Screenshot 2026-12-15 at 7.36.29 pm.webp,implant slice baseline 3h16m,engineering_evidence
+19_reference_support_optimisation.webp,Screenshot 2026-12-15 at 7.39.19 pm (2).webp,reference support optimisation,reference
+20_implant_slice_optimised_1h44m.webp,Screenshot 2026-12-15 at 7.39.19 pm.webp,implant slice optimised 1h44m,engineering_evidence
+21_implant_slice_arachne_1h50m.webp,Screenshot 2026-12-15 at 8.02.44 pm.webp,implant slice arachne 1h50m,engineering_evidence
+22_skull_slice_baseline_13h24m.webp,Screenshot 2026-12-15 at 8.21.22 pm.webp,skull slice baseline 13h24m,engineering_evidence
+23_skull_slice_trimmed_6h01m.webp,Screenshot 2026-12-15 at 8.24.48 pm.webp,skull slice trimmed 6h01m,engineering_evidence
