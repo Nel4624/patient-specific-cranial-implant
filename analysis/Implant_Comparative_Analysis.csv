@@ -1,0 +1,7 @@
+Version,Design,Object,Material,Density_g_cm3,Volume_mm3,Estimated_Mass_g,Material_Reduction_pct,Surface_Area_mm2,Vertices,Faces,Triangles,Boundary_Edges,Non_Manifold_Edges,Inconsistent_Edges,Loose_Vertices,Connected_Components,Topology_Check,Dimension_X_mm,Dimension_Y_mm,Dimension_Z_mm
+V03,Solid,Cranial_Implant_Solid_v03,Ti-6Al-4V,4.43,21022.7872,93.1309,0.0,21754.7615,2936,5723,5868,0,0,0,0,1,PASS,55.257,114.452,96.43
+V04,Circular,Cranial_Implant_Perforated_v04,Ti-6Al-4V,4.43,19344.2889,85.6952,7.984,22326.076,10815,9114,22034,0,0,0,0,1,PASS,55.257,114.452,96.43
+V05,Square,Cranial_Implant_Rectangular_v05,Ti-6Al-4V,4.43,15347.7965,67.9907,26.994,21126.1283,7074,6420,14704,0,0,0,0,1,PASS,55.257,114.452,96.43
+V06,Hexagonal,Cranial_Implant_Hexagonal_v06,Ti-6Al-4V,4.43,13828.4691,61.2601,34.222,20318.2466,8262,6650,17184,0,0,0,0,1,PASS,55.252,114.452,96.43
+V07b,Triangular,Cranial_Implant_Triangular_v07b,Ti-6Al-4V,4.43,18336.3951,81.2302,12.778,22792.0135,6168,6587,12828,0,0,0,0,1,PASS,55.257,114.452,96.43
+V08,Fine Honeycomb,Cranial_Implant_Fine_Lattice_v08,Ti-6Al-4V,4.43,13518.2315,59.8858,35.697,26259.3062,19225,11089,41218,0,0,0,0,1,PASS,55.256,114.452,96.43
