@@ -8,6 +8,10 @@ I submitted my initial design (V17) on 15 December 2026. Although the submission
 
 > Academic engineering design exercise. No design here is clinically validated or suitable for implantation.
 
+## Repository navigation
+
+[Browse the complete tracked-file index](PROJECT_INDEX.md) for design documentation, CAD exports, analysis, visual evidence and reports. The complete local development archive is retained as an unpublished draft release; its contents are not yet individually indexed in Git.
+
 ## Development highlights
 
 | Metric | Result |
