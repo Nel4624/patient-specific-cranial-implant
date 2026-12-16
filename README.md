@@ -12,6 +12,19 @@ I submitted my initial design (V17) on 15 December 2026. Although the submission
 
 [Browse the complete tracked-file index](PROJECT_INDEX.md) for design documentation, CAD exports, analysis, visual evidence and reports. The complete local development archive is retained as an unpublished draft release; its contents are not yet individually indexed in Git.
 
+## Repository structure
+
+| Path | Contents |
+|---|---|
+| `docs/` | Requirements, concept selection, materials, CAD workflow, FEA plan, research and decision logs, design notebook |
+| `cad/` | Prototype STL geometry and the [Blender iteration register](cad/BLENDER_ITERATIONS.csv) (native `.blend` files are held outside Git and verified by SHA-256) |
+| `FEA/STL/` | Submission concepts A–C; `post_submission/` holds the current V29 solid and V30C perforated models |
+| `scripts/` | Blender Python: `submission/` (up to V17) and `post_submission/` (V27–V30C, FEA export) |
+| `analysis/` | Comparison tables, thickness and perforation data, inspection reports and terminal logs |
+| `evidence/` | Screenshots and the evidence register |
+| `report/` | Submitted engineering report and condensed submission (PDF) |
+| `PROVENANCE.csv` | Where every imported file came from, with its SHA-256 hash |
+
 ## Development highlights
 
 | Metric | Result |
@@ -99,4 +112,4 @@ Data: [analysis/shell_pattern_volumes.csv](analysis/shell_pattern_volumes.csv). 
 1. Resolve perforated STL round-trip defects and archive both verified exports.
 2. Compare V29 and V30C with equivalent FEA conditions and mesh convergence checks.
 3. Verify actual ligament and regional thickness, and investigate fixation/contact mechanics.
-4. Archive local scripts, reports, screenshots and prototype evidence separately from the submitted report.
+4. Run FEA on the committed post-submission STL models and add the solver results under `analysis/fea_results/`.

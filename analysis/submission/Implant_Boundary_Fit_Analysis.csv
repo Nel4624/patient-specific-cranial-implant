@@ -1,0 +1,2 @@
+Reference,Skull,Boundary_Length_mm,Boundary_Samples,Rim_to_Skull_Mean_mm,Rim_to_Skull_Median_mm,Rim_to_Skull_RMS_mm,Rim_to_Skull_P95_mm,Rim_to_Skull_Max_mm,Rim_to_Skull_Min_mm,Rim_to_Skull_Within_0.25mm_pct,Rim_to_Skull_Within_0.5mm_pct,Rim_to_Skull_Within_1.0mm_pct,Rim_to_Skull_Within_2.0mm_pct
+Cranial_Implant_Surface_v02,PS Internship Challenge 3 - Cranioplasty Skull Model,364.6032,806,0.04208,0.02715,0.06126,0.13672,0.25568,8e-05,99.628,100.0,100.0,100.0

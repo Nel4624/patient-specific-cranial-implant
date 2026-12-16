@@ -1,0 +1,13 @@
+===== V18 LOCAL FLANGE RECONSTRUCTION =====
+Mapped vertices: 822
+Fallback vertices: 192
+Mapping success: 81.07%
+Nominal thickness: 2.0 mm
+Nominal clearance: 0.2 mm
+Non-manifold edges: 0
+Skull intersection pairs: 3815
+Flagged flange faces: 663
+Body union: NOT YET PERFORMED
+Taper: NOT YET APPLIED
+Minimum thickness: NOT YET VERIFIED
+==========================================

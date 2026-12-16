@@ -1,0 +1,26 @@
+===== V28 ANATOMICAL ANALYSIS =====
+Sampling positions: 8101
+
+MIRRORED SKULL THICKNESS
+Valid samples: 0
+
+NATIVE SKULL THICKNESS
+Valid samples: 732
+Minimum: 2.588 mm
+5th percentile: 3.378 mm
+25th percentile: 5.345 mm
+Median: 6.082 mm
+Mean: 6.218 mm
+75th percentile: 6.874 mm
+95th percentile: 9.914 mm
+Maximum: 14.954 mm
+
+MIRROR-NATIVE OUTER HEIGHT DIFFERENCE
+Valid samples: 0
+
+Measurement: inward normal ray sampling
+Thickness acceptance range: 0.5-15 mm
+Missing or rejected samples excluded
+Mirror registration not independently verified
+No geometry modified
+==================================

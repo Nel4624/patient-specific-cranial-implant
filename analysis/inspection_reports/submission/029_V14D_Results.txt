@@ -1,0 +1,11 @@
+V14D UNIFORM PERIPHERAL FLANGE
+==============================
+Outward width: 6.0 mm
+Inward overlap: 2.0 mm
+Axial thickness: 1.5 mm
+Nominal axial clearance: 0.2 mm
+Perimeter samples: 360
+Bone surface hits: 6098
+Missing samples: 0
+Non-manifold edges: 0
+Intersection and fit validation pending

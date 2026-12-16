@@ -113,3 +113,37 @@ V29 solid: SimScale setup and coarse mesh completed (approximately 355,100 cells
 
 - [README.md](scripts/README.md)
 
+
+## Post-submission FEA geometry
+
+- [post_submission/README.md](FEA/STL/post_submission/README.md)
+- [FEA_A_V29_Solid_mm.stl](FEA/STL/post_submission/FEA_A_V29_Solid_mm.stl)
+- [FEA_B_V30C_Perforated_mm.stl](FEA/STL/post_submission/FEA_B_V30C_Perforated_mm.stl)
+- [uncentred_exports/](FEA/STL/post_submission/uncentred_exports)
+
+## CAD
+
+- [cad/README.md](cad/README.md)
+- [Blender iteration register (20 files, SHA-256)](cad/BLENDER_ITERATIONS.csv)
+- [Cranial_Defect_Skull_Prototype.stl](cad/stl/Cranial_Defect_Skull_Prototype.stl)
+- [Cranial_Implant_Hexagonal_v06.stl](cad/stl/Cranial_Implant_Hexagonal_v06.stl)
+
+## Scripts
+
+- [scripts/README.md](scripts/README.md): submission-stage scripts (34 files) and post-submission scripts V27–V30C
+
+## Additional analysis
+
+- [analysis/README.md](analysis/README.md)
+- [submission/](analysis/submission): anatomical fit, boundary fit, flange geometry
+- [post_submission/](analysis/post_submission): V28/V28B thickness, V30 hole positions
+- [inspection_reports/](analysis/inspection_reports) and [terminal_logs/](analysis/terminal_logs)
+
+## Reports
+
+- [Full engineering report](report/Nelufer_Raji_Cranioplasty_Implant_Report.pdf)
+- [Condensed submission](report/Nelufer_Raji_Cranioplasty_Implant_Report_Condensed.pdf)
+
+## Provenance
+
+- [PROVENANCE.csv](PROVENANCE.csv): source path and SHA-256 for every imported file

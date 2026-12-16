@@ -1,0 +1,37 @@
+00:00.556  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V29.blend"
+Accepted hole positions: 116
+Applying perforations...
+===== V30 PERFORATION REPORT =====
+Pattern: staggered graded circular
+Proposed perforations: 116
+Large hole cutters: 83
+Small hole cutters: 33
+Projected pitch: 8.00 mm
+Protected projected rim: 8.00 mm
+Original volume: 32758.17 mm3
+Final volume: 27339.54 mm3
+Volume reduction: 16.54%
+Estimated titanium mass: 121.11 g
+Vertices: 27234
+Triangles: 54928
+Connected components: 1
+Non-manifold edges: 0
+Degenerate faces: 1
+Skull overlap pairs: 0
+Red intersection faces: 0
+Sampled penetrating vertices: 0
+Non-adjacent self-overlap pairs: 25
+Basic geometry gate: FAIL
+Original V29: UNCHANGED
+Mirrored skull alignment: UNCHANGED
+Cut direction: common outward axis
+Actual through-hole count: NOT VERIFIED
+Actual minimum ligament: NOT VERIFIED
+Post-perforation thickness: NOT VERIFIED
+Mechanical performance: NOT VERIFIED
+Clinical suitability: NOT VERIFIED
+Info: Saved as "Skull_Mesh_Optimisation_V30_REVIEW_REQUIRED.blend"
+SAVED: <project>/Skull_Mesh_Optimisation_V30_REVIEW_REQUIRED.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

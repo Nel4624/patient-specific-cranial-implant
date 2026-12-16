@@ -1,0 +1,50 @@
+===== IMPLANT THICKNESS COMPARISON =====
+
+OBJECT: V16_Integrated_Anatomical_Implant
+Valid thickness samples: 7519
+Rejected/missed samples: 1572
+Volume mm3: 16440.28
+Degenerate faces: 0
+Minimum sampled thickness: 0.013 mm
+5th percentile: 1.562 mm
+Median: 2.000 mm
+95th percentile: 5.156 mm
+Maximum sampled thickness: 14.106 mm
+Samples below 0.5 mm: 178
+Samples below 1.0 mm: 244
+------------------------------
+
+OBJECT: V16B_Stepped_Anatomical_Implant
+Valid thickness samples: 8432
+Rejected/missed samples: 2089
+Volume mm3: 19739.50
+Degenerate faces: 56
+Minimum sampled thickness: 0.013 mm
+5th percentile: 1.279 mm
+Median: 2.000 mm
+95th percentile: 6.806 mm
+Maximum sampled thickness: 14.999 mm
+Samples below 0.5 mm: 178
+Samples below 1.0 mm: 253
+------------------------------
+
+OBJECT: V16C_Conforming_Stepped_Implant
+Valid thickness samples: 8324
+Rejected/missed samples: 2218
+Volume mm3: 15476.48
+Degenerate faces: 30
+Minimum sampled thickness: 0.012 mm
+5th percentile: 0.192 mm
+Median: 2.000 mm
+95th percentile: 5.146 mm
+Maximum sampled thickness: 12.886 mm
+Samples below 0.5 mm: 975
+Samples below 1.0 mm: 1281
+------------------------------
+
+Method: inward normal ray sampling
+Thickness values are approximate.
+Geometry modified: NO
+Display materials modified: YES
+Clinical validation: NO
+====================================

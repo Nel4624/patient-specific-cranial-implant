@@ -1,0 +1,96 @@
+00:02.688  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V28.blend"
+Recovering paired surface geometry...
+Paired vertices recovered: 8101
+Building local curvature operators...
+Baseline triangulated overlaps: 0
+Baseline affected area: 0.0
+Baseline curvature residual: 0.023520334576389575
+Testing rim: 4 transition: 4
+Rim 4 mm, transition 4 mm: overlaps=0, inside samples=0, core error=0.033, rim error=4.254, score=4.884
+Testing rim: 4 transition: 6
+Rim 4 mm, transition 6 mm: overlaps=0, inside samples=0, core error=0.027, rim error=4.254, score=4.885
+Testing rim: 4 transition: 8
+Rim 4 mm, transition 8 mm: overlaps=0, inside samples=0, core error=0.022, rim error=4.254, score=4.881
+Testing rim: 6 transition: 4
+Rim 6 mm, transition 4 mm: overlaps=0, inside samples=0, core error=0.043, rim error=4.138, score=4.787
+Testing rim: 6 transition: 6
+Rim 6 mm, transition 6 mm: overlaps=0, inside samples=0, core error=0.036, rim error=4.137, score=4.780
+Testing rim: 6 transition: 8
+Rim 6 mm, transition 8 mm: overlaps=0, inside samples=0, core error=0.021, rim error=4.138, score=4.764
+Testing rim: 8 transition: 4
+Rim 8 mm, transition 4 mm: overlaps=0, inside samples=0, core error=0.060, rim error=3.942, score=4.610
+Testing rim: 8 transition: 6
+Rim 8 mm, transition 6 mm: overlaps=0, inside samples=0, core error=0.035, rim error=3.937, score=4.578
+Testing rim: 8 transition: 8
+Rim 8 mm, transition 8 mm: overlaps=0, inside samples=0, core error=0.020, rim error=3.937, score=4.561
+===== V29 REINFORCED RIM REPORT =====
+Central shell target: 2.5 mm
+Exterior geometry: preserved from V28
+Mirrored skull alignment: unchanged
+Rim 4 mm, transition 4 mm: overlaps=0, inside samples=0, core error=0.033, rim error=4.254, score=4.884
+Rim 4 mm, transition 6 mm: overlaps=0, inside samples=0, core error=0.027, rim error=4.254, score=4.885
+Rim 4 mm, transition 8 mm: overlaps=0, inside samples=0, core error=0.022, rim error=4.254, score=4.881
+Rim 6 mm, transition 4 mm: overlaps=0, inside samples=0, core error=0.043, rim error=4.138, score=4.787
+Rim 6 mm, transition 6 mm: overlaps=0, inside samples=0, core error=0.036, rim error=4.137, score=4.780
+Rim 6 mm, transition 8 mm: overlaps=0, inside samples=0, core error=0.021, rim error=4.138, score=4.764
+Rim 8 mm, transition 4 mm: overlaps=0, inside samples=0, core error=0.060, rim error=3.942, score=4.610
+Rim 8 mm, transition 6 mm: overlaps=0, inside samples=0, core error=0.035, rim error=3.937, score=4.578
+Rim 8 mm, transition 8 mm: overlaps=0, inside samples=0, core error=0.020, rim error=3.937, score=4.561
+
+===== SELECTED V29 DESIGN =====
+Rim width: 8 mm
+Transition width: 8 mm
+Skull overlap pairs: 0
+Inside samples: 0
+Maximum sampled penetration: 0.000 mm
+Self-overlap pairs: 0
+Connected components: 1
+Non-manifold edges: 0
+Degenerate faces: 0
+Estimated core thickness RMS error: 0.020 mm
+Estimated rim thickness RMS error: 3.937 mm
+Exterior displacement: 0.000000 mm
+Volume: 32758.17 mm3
+Estimated titanium mass: 145.12 g
+Volume reduction from V28: 34.79%
+
+REGIONAL NORMAL-RAY THICKNESS
+Central shell
+Samples: 20312
+Percentile 0: 2.262 mm
+Percentile 5: 2.401 mm
+Percentile 50: 2.489 mm
+Percentile 95: 2.561 mm
+Percentile 100: 2.723 mm
+Locating rim
+Samples: 4443
+Percentile 0: 0.744 mm
+Percentile 5: 2.239 mm
+Percentile 50: 3.038 mm
+Percentile 95: 4.869 mm
+Percentile 100: 15.901 mm
+Transition
+Samples: 4486
+Percentile 0: 2.260 mm
+Percentile 5: 2.417 mm
+Percentile 50: 3.470 mm
+Percentile 95: 5.031 mm
+Percentile 100: 7.032 mm
+External flange
+Samples: 3055
+Percentile 0: 0.351 mm
+Percentile 5: 0.623 mm
+Percentile 50: 1.163 mm
+Percentile 95: 1.975 mm
+Percentile 100: 16.833 mm
+
+Basic geometry gate: PASS
+Mechanical stability: NOT VERIFIED
+Fixation strength: NOT VERIFIED
+Clinical suitability: NOT VERIFIED
+Perforations: NONE
+Info: Saved as "Skull_Mesh_Optimisation_V29.blend"
+V29 SAVED SUCCESSFULLY
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

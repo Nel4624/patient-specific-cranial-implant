@@ -1,0 +1,9 @@
+V13 REFINED FIXATION
+-----------------------------
+Collection: V13_Refined_Fixation.001
+Implant bases: 1
+Fixation tabs: 5
+Root extension: 2.0 mm
+Empty source tabs automatically skipped.
+Surface placement requires inspection.
+Boolean integration pending.

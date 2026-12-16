@@ -1,0 +1,30 @@
+
+===== V16B ANATOMICAL ANALYSIS =====
+
+Implant: V16_Integrated_Anatomical_Implant
+Skull: PS Internship Challenge 3 - Cranioplasty Skull Model
+
+Millimetres per unit: 1.0000000474974513
+
+Implant vertices: 11971
+Implant faces: 9092
+
+Centre:
+[58.17562458387902, 375.50996991253845, 1035.93535721785]
+
+Principal axes:
+[[0.352685397436866, 0.766261747260597, -0.5370809483866815], [-0.2108206400137657, 0.6242737639432876, 0.7522213274005641], [0.9116839738522259, -0.1520697285366744, 0.381716032521292]]
+
+Estimated outward direction:
+[0.9116839738522259, -0.1520697285366744, 0.381716032521292]
+
+Skull surface distances (mm):
+
+Minimum: 0.0000
+Median: 19.9938
+Mean: 21.1149
+Maximum: 48.6364
+
+Geometry modified: NO
+
+===================================

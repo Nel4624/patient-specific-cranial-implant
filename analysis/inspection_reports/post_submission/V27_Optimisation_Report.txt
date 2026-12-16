@@ -1,0 +1,29 @@
+===== V27 OPTIMISATION REPORT =====
+Candidates tested: 3
+Selected strength: 0.35
+Baseline triangulated overlap pairs: 285
+Final overlap pairs: 0
+Baseline flagged triangle area: 104.921 mm2
+Final flagged triangle area: 0.000 mm2
+Baseline curvature residual: 0.098342 mm
+Final curvature residual: 0.022814 mm
+Exterior RMS change: 0.171 mm
+Maximum exterior change: 0.850 mm
+Maximum underside change: 0.500 mm
+Minimum directional depth: 1.000 mm
+Median flange gap: 0.300 mm
+95th percentile flange gap: 0.536 mm
+Maximum sampled penetration: 0.000 mm
+Connected components: 1
+Non-manifold edges: 0
+Degenerate faces: 0
+Volume: 28397.43 mm3
+Estimated titanium mass: 125.80 g
+Basic topology: PASS
+Global implant translation: NO
+Original workspace preserved: YES
+Independent wall thickness: NOT VERIFIED
+Self-intersection: NOT VERIFIED
+Visual contour: REQUIRES INSPECTION
+Perforations: PENDING
+===================================

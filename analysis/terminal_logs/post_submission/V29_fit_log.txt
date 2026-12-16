@@ -1,0 +1,51 @@
+00:00.588  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V29.blend"
+===== V29 CONTROLLED FIT INSPECTION =====
+Skull overlap pairs: 0
+Intersection-flagged faces: 0
+Sampled penetrating faces: 0
+Total red faces: 0
+Accepted clearance samples: 1536
+Missed or rejected clearance rays: 50
+
+LOCATING WALL
+Accepted samples: 182
+Unresolved rays: 48
+Clearance percentile 0: 0.023 mm
+Clearance percentile 5: 0.110 mm
+Clearance percentile 25: 0.249 mm
+Clearance percentile 50: 0.344 mm
+Clearance percentile 75: 0.490 mm
+Clearance percentile 95: 0.761 mm
+Clearance percentile 100: 1.138 mm
+Controlled clearance: 117 samples (64.29%)
+Excess clearance: 43 samples (23.63%)
+Tight clearance: 22 samples (12.09%)
+
+FLANGE UNDERSIDE
+Accepted samples: 1354
+Unresolved rays: 2
+Clearance percentile 0: 0.055 mm
+Clearance percentile 5: 0.166 mm
+Clearance percentile 25: 0.264 mm
+Clearance percentile 50: 0.338 mm
+Clearance percentile 75: 0.392 mm
+Clearance percentile 95: 0.542 mm
+Clearance percentile 100: 2.394 mm
+Controlled clearance: 1219 samples (90.03%)
+Excess clearance: 88 samples (6.50%)
+Tight clearance: 47 samples (3.47%)
+
+Original V29 geometry: UNCHANGED
+Mirrored skull alignment: UNCHANGED
+Clearance thresholds: PROVISIONAL
+Clearance sampling: DIRECTIONAL
+Unresolved rays: NOT CLASSIFIED AS PASS
+Insertion path: NOT VERIFIED
+Rocking resistance: NOT VERIFIED
+Mechanical stability: NOT VERIFIED
+Clinical suitability: NOT VERIFIED
+Info: Saved as "Skull_Mesh_Optimisation_V29_Fit_Inspection.blend"
+FIT INSPECTION SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

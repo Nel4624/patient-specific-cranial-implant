@@ -1,0 +1,14 @@
+00:00.593  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V30C.blend"
+Exporting: V29_Reinforced_Anatomical_Rim
+Exporting: V30C_Repaired_Circular_Implant
+Traceback (most recent call last):
+  File "<project>/Engineering_Analysis/Export_FEA_Models.py", line 255, in <module>
+    raise RuntimeError(
+    ...<5 lines>...
+    )
+RuntimeError: STL verification failed: FEA_B_V30C_Perforated_mm.stl; nonmanifold=0; degenerate=1; volume error=2.1253154671819848e-05%
+
+Error: script failed, file: '<project>/Engineering_Analysis/Export_FEA_Models.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

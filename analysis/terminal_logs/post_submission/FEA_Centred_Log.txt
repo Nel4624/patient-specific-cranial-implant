@@ -1,0 +1,34 @@
+00:00.498  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V30C.blend"
+Exporting: V29_Reinforced_Anatomical_Rim
+
+FEA_A_V29_Solid_mm.stl
+Triangles: 32400
+Dimensions mm: [61.66748809814453, 124.10317993164062, 104.8675537109375]
+Components: 1
+Non-manifold edges: 0
+Degenerate faces: 0
+Non-adjacent self-overlaps: 0
+Volume mm3: 32758.16928
+Volume error: 0.00000000%
+Exporting: V30C_Repaired_Circular_Implant
+
+FEA_B_V30C_Perforated_mm.stl
+Triangles: 54828
+Dimensions mm: [61.66748809814453, 124.10317993164062, 104.8675537109375]
+Components: 1
+Non-manifold edges: 0
+Degenerate faces: 1
+Non-adjacent self-overlaps: 2
+Volume mm3: 27339.53319
+Volume error: 0.00000000%
+Traceback (most recent call last):
+  File "<project>/Engineering_Analysis/Export_FEA_Centred.py", line 212, in <module>
+    raise RuntimeError(
+        "Export screening failed: " + filename
+    )
+RuntimeError: Export screening failed: FEA_B_V30C_Perforated_mm.stl
+
+Error: script failed, file: '<project>/Engineering_Analysis/Export_FEA_Centred.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

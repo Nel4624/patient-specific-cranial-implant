@@ -1,0 +1,41 @@
+00:00.646  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V29.blend"
+Baseline overlap pairs: 0
+
+TRANSLATION SCREENING
+Lateral U positive: last clear 0.0000 mm; first blocked 0.0008 mm; overlap pairs 4
+Lateral U negative: last clear 0.0234 mm; first blocked 0.0242 mm; overlap pairs 5
+Lateral V positive: last clear 0.0563 mm; first blocked 0.0570 mm; overlap pairs 5
+Lateral V negative: last clear 0.0000 mm; first blocked 0.0008 mm; overlap pairs 4
+Outward positive: no detected obstruction through 3.000 mm
+Outward negative: last clear 0.0000 mm; first blocked 0.0008 mm; overlap pairs 4
+
+ROTATION SCREENING
+Lateral U positive rotation: last clear 0.0008 deg; first blocked 0.0016 deg; overlap pairs 4
+Lateral U negative rotation: last clear 0.0375 deg; first blocked 0.0383 deg; overlap pairs 6
+Lateral V positive rotation: last clear 0.0000 deg; first blocked 0.0008 deg; overlap pairs 4
+Lateral V negative rotation: last clear 0.0172 deg; first blocked 0.0180 deg; overlap pairs 6
+Outward positive rotation: last clear 0.0797 deg; first blocked 0.0805 deg; overlap pairs 4
+Outward negative rotation: last clear 0.0000 deg; first blocked 0.0008 deg; overlap pairs 4
+
+STRAIGHT INSERTION PATH
+Insertion path length: 20 mm
+Insertion sampling interval: 0.25 mm
+Insertion poses tested: 81
+Obstructed insertion poses: 0
+Straight insertion screening: NO OBSTRUCTION AT SAMPLED POSES
+
+Inspection copies created: 11
+Original geometry: UNCHANGED
+Mirrored alignment: UNCHANGED
+Collision method: triangle overlap
+Continuous collision detection: NOT PERFORMED
+Rotation pivot: implant vertex centroid
+Combined movement: NOT TESTED
+Contact forces: NOT TESTED
+Mechanical stability: NOT VERIFIED
+Clinical suitability: NOT VERIFIED
+Info: Saved as "Skull_Mesh_Optimisation_V29_Movement_Test.blend"
+MOVEMENT TEST SAVED
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

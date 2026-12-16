@@ -1,0 +1,19 @@
+
+===== V15 INTEGRATED FLANGE =====
+
+Vertices: 15551
+Faces: 13278
+Triangles: 32506
+
+Connected components: 1
+Non-manifold edges: 255
+Boundary edges: 0
+Volume: 18684.90 mm3
+
+Basic topology check: FAIL
+
+Fixation holes: Not added
+Original V14F preserved: YES
+Clinical validation: NOT PERFORMED
+
+=================================

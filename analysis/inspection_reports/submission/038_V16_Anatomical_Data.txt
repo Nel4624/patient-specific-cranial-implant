@@ -1,0 +1,866 @@
+===== V16 GEOMETRY INVENTORY =====
+Unit system: METRIC
+Unit scale: 0.0010000000474974513
+Millimetres per Blender unit: 1.0000000474974513
+
+OBJECT: Cranial_Implant_Fine_Lattice_v08
+Collections: Scene Collection
+Vertices: 19225
+Triangles: 41218
+Dimensions mm: (55.256, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.083, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY, BOOLEAN
+
+Volume mm3: 13518.232
+------------------------------
+OBJECT: Cranial_Implant_Hexagonal_v06
+Collections: Scene Collection
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY, BOOLEAN
+
+Volume mm3: 13828.471
+------------------------------
+OBJECT: Cranial_Implant_Hexagonal_v06_Print
+Collections: Scene Collection
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13828.463
+------------------------------
+OBJECT: Cranial_Implant_Perforated_v04
+Collections: Collection
+Vertices: 10815
+Triangles: 22034
+Dimensions mm: (55.257, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.084, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BOOLEAN
+
+Volume mm3: 19344.296
+------------------------------
+OBJECT: Cranial_Implant_Rectangular_v05
+Collections: Scene Collection
+Vertices: 7074
+Triangles: 14704
+Dimensions mm: (55.257, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.084, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BOOLEAN
+
+Volume mm3: 15347.798
+------------------------------
+OBJECT: Cranial_Implant_Solid_v03
+Collections: Collection
+Vertices: 2936
+Triangles: 5868
+Dimensions mm: (55.257, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.084, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 21022.788
+------------------------------
+OBJECT: Cranial_Implant_Surface_v01
+Collections: Collection
+Vertices: 748
+Triangles: 1492
+Dimensions mm: (52.979, 112.12, 99.479)
+World minimum mm: (19.563, 322.329, 979.416)
+World maximum mm: (72.542, 434.449, 1078.894)
+Location: (0.398, 294.302, 988.075)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: SMOOTH, SHRINKWRAP, SOLIDIFY
+
+Volume mm3: 29931.577
+------------------------------
+OBJECT: Cranial_Implant_Surface_v02
+Collections: Collection
+Vertices: 1468
+Triangles: 2789
+Dimensions mm: (54.837, 114.452, 96.43)
+World minimum mm: (20.247, 321.061, 981.033)
+World maximum mm: (75.084, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 145
+Non-manifold edges: 145
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY
+
+------------------------------
+OBJECT: Cranial_Implant_Triangular_v07b
+Collections: Scene Collection
+Vertices: 6168
+Triangles: 12828
+Dimensions mm: (55.257, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.084, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY, BOOLEAN
+
+Volume mm3: 18336.394
+------------------------------
+OBJECT: Cranial_Implant_v09A_Four_Tabs
+Collections: Scene Collection
+Vertices: 8747
+Triangles: 18166
+Dimensions mm: (55.252, 131.63, 103.539)
+World minimum mm: (19.827, 312.781, 973.924)
+World maximum mm: (75.079, 444.41, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 14223.617
+------------------------------
+OBJECT: Cranial_Implant_v09B_Six_Tabs
+Collections: Scene Collection
+Vertices: 364
+Triangles: 724
+Dimensions mm: (40.916, 100.409, 95.367)
+World minimum mm: (34.023, 312.781, 974.977)
+World maximum mm: (74.939, 413.19, 1070.344)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 552.182
+------------------------------
+OBJECT: Cranial_Implant_v09C_Tapered_Tabs
+Collections: Scene Collection
+Vertices: 9091
+Triangles: 18866
+Dimensions mm: (56.273, 130.229, 105.798)
+World minimum mm: (18.806, 313.481, 975.677)
+World maximum mm: (75.079, 443.71, 1081.475)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 14447.027
+------------------------------
+OBJECT: Fine_Lattice_Cutters_v08
+Collections: Scene Collection
+Vertices: 8316
+Triangles: 13860
+Dimensions mm: (59.001, 113.47, 93.779)
+World minimum mm: (22.101, 321.039, 984.197)
+World maximum mm: (81.102, 434.509, 1077.976)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 45011.666
+------------------------------
+OBJECT: Hexagonal_Cutters_v06
+Collections: Scene Collection
+Vertices: 1992
+Triangles: 3320
+Dimensions mm: (69.351, 121.36, 105.921)
+World minimum mm: (20.766, 316.971, 980.629)
+World maximum mm: (90.117, 438.331, 1086.55)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 107820.193
+------------------------------
+OBJECT: Implant_Contour_v01
+Collections: Collection
+Vertices: 34194
+Triangles: 68058
+Dimensions mm: (145.299, 197.776, 163.061)
+World minimum mm: (-73.709, 277.761, 922.04)
+World maximum mm: (71.59, 475.536, 1085.101)
+Location: (0.398, 294.302, 988.075)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 564
+Non-manifold edges: 564
+Modifiers: 
+
+------------------------------
+OBJECT: Preforation_Cutter
+Collections: Scene Collection
+Vertices: 6528
+Triangles: 12648
+Dimensions mm: (100.0, 91.0, 75.0)
+World minimum mm: (4.632, 332.699, 990.026)
+World maximum mm: (104.632, 423.699, 1065.026)
+Location: (54.632, 310.199, 967.526)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 71637.210
+------------------------------
+OBJECT: PS Internship Challenge 3 - Cranioplasty Skull Model
+Collections: Collection
+Vertices: 130165
+Triangles: 260546
+Dimensions mm: (145.263, 197.735, 163.059)
+World minimum mm: (-70.763, 277.79, 922.019)
+World maximum mm: (74.5, 475.526, 1085.078)
+Location: (0.398, 294.302, 988.075)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE
+
+Volume mm3: 533379.626
+------------------------------
+OBJECT: Rectangular_Cutters_v05
+Collections: Scene Collection
+Vertices: 1120
+Triangles: 1680
+Dimensions mm: (75.36, 122.019, 100.771)
+World minimum mm: (19.714, 318.258, 985.853)
+World maximum mm: (95.074, 440.277, 1086.624)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 113400.002
+------------------------------
+OBJECT: Skull_Mirrored_Reference
+Collections: Collection
+Vertices: 130165
+Triangles: 260546
+Dimensions mm: (145.263, 197.735, 163.059)
+World minimum mm: (-70.135, 277.027, 920.057)
+World maximum mm: (75.129, 474.763, 1083.116)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (-1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE
+
+Volume mm3: 533379.626
+------------------------------
+OBJECT: Triangular_Cutters_v07
+Collections: Scene Collection
+Vertices: 966
+Triangles: 1288
+Dimensions mm: (69.667, 116.179, 96.873)
+World minimum mm: (20.474, 315.177, 990.446)
+World maximum mm: (90.141, 431.356, 1087.32)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 102481.113
+------------------------------
+OBJECT: Triangular_Cutters_v07b
+Collections: Scene Collection
+Vertices: 744
+Triangles: 992
+Dimensions mm: (55.982, 112.283, 88.931)
+World minimum mm: (27.211, 321.31, 987.348)
+World maximum mm: (83.193, 433.593, 1076.279)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 21477.437
+------------------------------
+OBJECT: v10_Surface_Tab_01
+Collections: v10_Surface_Fixation_Concept
+Vertices: 806
+Triangles: 1612
+Dimensions mm: (11.063, 7.212, 4.744)
+World minimum mm: (10.853, 352.316, 1076.689)
+World maximum mm: (21.917, 359.529, 1081.432)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 62.176
+------------------------------
+OBJECT: v10_Surface_Tab_02
+Collections: v10_Surface_Fixation_Concept
+Vertices: 821
+Triangles: 1642
+Dimensions mm: (10.434, 11.99, 7.493)
+World minimum mm: (18.632, 311.33, 1047.814)
+World maximum mm: (29.066, 323.32, 1055.307)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 76.109
+------------------------------
+OBJECT: v10_Surface_Tab_03
+Collections: v10_Surface_Fixation_Concept
+Vertices: 800
+Triangles: 1600
+Dimensions mm: (11.036, 11.146, 20.891)
+World minimum mm: (48.613, 321.195, 992.762)
+World maximum mm: (59.648, 332.341, 1013.652)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 134.318
+------------------------------
+OBJECT: v10_Surface_Tab_04
+Collections: v10_Surface_Fixation_Concept
+Vertices: 944
+Triangles: 1888
+Dimensions mm: (6.406, 6.998, 18.739)
+World minimum mm: (69.531, 401.687, 965.209)
+World maximum mm: (75.937, 408.685, 983.948)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 98.450
+------------------------------
+OBJECT: v10_Surface_Tab_05
+Collections: v10_Surface_Fixation_Concept
+Vertices: 828
+Triangles: 1656
+Dimensions mm: (4.707, 8.964, 10.206)
+World minimum mm: (63.957, 432.804, 1000.641)
+World maximum mm: (68.663, 441.767, 1010.847)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 67.059
+------------------------------
+OBJECT: v10_Surface_Tab_06
+Collections: v10_Surface_Fixation_Concept
+Vertices: 852
+Triangles: 1704
+Dimensions mm: (7.787, 8.978, 5.313)
+World minimum mm: (45.239, 423.87, 1056.21)
+World maximum mm: (53.027, 432.848, 1061.522)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 50.712
+------------------------------
+OBJECT: V12_Hexagonal_Base
+Collections: V12_Corrected_Integrated_Tabs
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13828.469
+------------------------------
+OBJECT: V12_Tab_01
+Collections: V12_Corrected_Integrated_Tabs
+Vertices: 772
+Triangles: 1544
+Dimensions mm: (10.963, 16.83, 15.46)
+World minimum mm: (39.82, 310.41, 1021.083)
+World maximum mm: (50.784, 327.24, 1036.543)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 117.925
+------------------------------
+OBJECT: V12_Tab_03
+Collections: V12_Corrected_Integrated_Tabs
+Vertices: 696
+Triangles: 1392
+Dimensions mm: (4.125, 10.279, 20.039)
+World minimum mm: (68.739, 415.92, 977.038)
+World maximum mm: (72.864, 426.199, 997.077)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 129.505
+------------------------------
+OBJECT: V12_Tab_04
+Collections: V12_Corrected_Integrated_Tabs
+Vertices: 712
+Triangles: 1424
+Dimensions mm: (6.152, 13.485, 9.303)
+World minimum mm: (58.937, 431.837, 1021.442)
+World maximum mm: (65.089, 445.323, 1030.744)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 121.938
+------------------------------
+OBJECT: V12_Tab_05
+Collections: V12_Corrected_Integrated_Tabs
+Vertices: 665
+Triangles: 1330
+Dimensions mm: (13.866, 9.733, 7.275)
+World minimum mm: (16.247, 372.906, 1076.189)
+World maximum mm: (30.113, 382.64, 1083.464)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 122.856
+------------------------------
+OBJECT: V12_Tab_06
+Collections: V12_Corrected_Integrated_Tabs
+Vertices: 756
+Triangles: 1512
+Dimensions mm: (17.311, 13.848, 5.67)
+World minimum mm: (9.789, 326.278, 1064.396)
+World maximum mm: (27.1, 340.127, 1070.066)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 114.934
+------------------------------
+OBJECT: V13_Hexagonal_Base.001
+Collections: V13_Refined_Fixation.001
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13828.469
+------------------------------
+OBJECT: V13_Tab_01.001
+Collections: V13_Refined_Fixation.001
+Vertices: 772
+Triangles: 1544
+Dimensions mm: (11.375, 18.763, 15.599)
+World minimum mm: (39.82, 310.41, 1021.083)
+World maximum mm: (51.196, 329.173, 1036.683)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 129.755
+------------------------------
+OBJECT: V13_Tab_03
+Collections: V13_Refined_Fixation.001
+Vertices: 696
+Triangles: 1392
+Dimensions mm: (3.85, 11.15, 21.388)
+World minimum mm: (68.739, 415.048, 977.038)
+World maximum mm: (72.589, 426.199, 998.426)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 142.611
+------------------------------
+OBJECT: V13_Tab_04
+Collections: V13_Refined_Fixation.001
+Vertices: 712
+Triangles: 1424
+Dimensions mm: (6.089, 15.441, 9.406)
+World minimum mm: (59.553, 429.881, 1021.442)
+World maximum mm: (65.641, 445.323, 1030.848)
+Location: (0.615, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 138.987
+------------------------------
+OBJECT: V13_Tab_05
+Collections: V13_Refined_Fixation.001
+Vertices: 665
+Triangles: 1330
+Dimensions mm: (15.057, 9.748, 8.816)
+World minimum mm: (18.56, 372.892, 1074.649)
+World maximum mm: (33.617, 382.64, 1083.464)
+Location: (2.312, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 137.904
+------------------------------
+OBJECT: V13_Tab_06
+Collections: V13_Refined_Fixation.001
+Vertices: 756
+Triangles: 1512
+Dimensions mm: (18.498, 14.899, 5.711)
+World minimum mm: (9.789, 326.278, 1064.257)
+World maximum mm: (28.288, 341.177, 1069.968)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 128.885
+------------------------------
+OBJECT: V14_Continuous_Flange
+Collections: V14_Peripheral_Flange
+Vertices: 10360
+Triangles: 20720
+Dimensions mm: (137.402, 121.7, 103.15)
+World minimum mm: (-62.774, 317.341, 977.453)
+World maximum mm: (74.628, 439.04, 1080.603)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: SOLIDIFY, BEVEL
+
+Volume mm3: 11291.576
+------------------------------
+OBJECT: V14_Hexagonal_Base
+Collections: V14_Peripheral_Flange
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13828.469
+------------------------------
+OBJECT: V14B_Continuous_Flange
+Collections: V14B_Corrected_Peripheral_Flange
+Vertices: 3262
+Triangles: 6524
+Dimensions mm: (58.253, 122.368, 103.048)
+World minimum mm: (16.853, 317.255, 977.679)
+World maximum mm: (75.106, 439.624, 1080.728)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 1778.490
+------------------------------
+OBJECT: V14B_Hexagonal_Base
+Collections: V14B_Corrected_Peripheral_Flange
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13828.469
+------------------------------
+OBJECT: V14C_Continuous_Flange
+Collections: V14C_Surface_Conforming_Flange
+Vertices: 3292
+Triangles: 6584
+Dimensions mm: (58.718, 122.353, 103.047)
+World minimum mm: (16.985, 317.262, 977.68)
+World maximum mm: (75.704, 439.615, 1080.727)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: BEVEL
+
+Volume mm3: 1581.107
+------------------------------
+OBJECT: V14C_Hexagonal_Base
+Collections: V14C_Surface_Conforming_Flange
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13828.469
+------------------------------
+OBJECT: V14D_Hexagonal_Base
+Collections: V14D_Uniform_Peripheral_Flange
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY, BOOLEAN
+
+Volume mm3: 13828.471
+------------------------------
+OBJECT: V14D_Uniform_Flange
+Collections: V14D_Uniform_Peripheral_Flange
+Vertices: 12240
+Triangles: 24480
+Dimensions mm: (47.687, 121.043, 103.447)
+World minimum mm: (28.487, 317.621, 978.177)
+World maximum mm: (76.174, 438.664, 1081.624)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 5019.681
+------------------------------
+OBJECT: V14E_Continuous_Flange
+Collections: V14E_Skull_Guided_Flange
+Vertices: 6240
+Triangles: 12480
+Dimensions mm: (61.456, 128.571, 108.836)
+World minimum mm: (14.707, 314.614, 973.794)
+World maximum mm: (76.163, 443.185, 1082.63)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 4876.463
+------------------------------
+OBJECT: V14E_Hexagonal_Base
+Collections: V14E_Skull_Guided_Flange
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY, BOOLEAN
+
+Volume mm3: 13828.471
+------------------------------
+OBJECT: V14F_Flange
+Collections: V14F_Refined_Flange
+Vertices: 6240
+Triangles: 12480
+Dimensions mm: (61.456, 128.571, 108.836)
+World minimum mm: (14.707, 314.614, 973.794)
+World maximum mm: (76.163, 443.185, 1082.63)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 4876.463
+------------------------------
+OBJECT: V14F_Hexagonal_Base
+Collections: V14F_Refined_Flange
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: DECIMATE, SMOOTH, SHRINKWRAP, SOLIDIFY, BOOLEAN
+
+Volume mm3: 13828.471
+------------------------------
+OBJECT: V14H_Flange_Map
+Collections: V14H_Interference_Map
+Vertices: 6240
+Triangles: 12480
+Dimensions mm: (61.456, 128.571, 108.836)
+World minimum mm: (14.707, 314.614, 973.794)
+World maximum mm: (76.163, 443.185, 1082.63)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 4875.938
+------------------------------
+OBJECT: V14H_Implant_Map
+Collections: V14H_Interference_Map
+Vertices: 8262
+Triangles: 17184
+Dimensions mm: (55.252, 114.452, 96.43)
+World minimum mm: (19.827, 321.061, 981.033)
+World maximum mm: (75.079, 435.513, 1077.463)
+Location: (0.0, 0.0, 0.0)
+Rotation: (0.0, 0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 0
+Modifiers: 
+
+Volume mm3: 13827.675
+------------------------------
+OBJECT: V15_Integrated_Implant
+Collections: V15_Integrated_Flange
+Vertices: 15551
+Triangles: 32506
+Dimensions mm: (61.456, 128.571, 108.836)
+World minimum mm: (14.707, 314.614, 973.794)
+World maximum mm: (76.163, 443.185, 1082.63)
+Location: (3.968, 293.539, 986.113)
+Rotation: (0.0, -0.0, 0.0)
+Scale: (1.0, 1.0, 1.0)
+Boundary edges: 0
+Non-manifold edges: 255
+Modifiers: 
+
+------------------------------

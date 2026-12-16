@@ -1,0 +1,44 @@
+===== V28 RECONSTRUCTION REPORT =====
+Spacing 12, width 15, transition 8: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02439, score=0.5515
+Spacing 12, width 15, transition 12: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02355, score=0.5292
+Spacing 12, width 15, transition 18: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02313, score=0.6534
+Spacing 16, width 20, transition 8: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02432, score=0.5497
+Spacing 16, width 20, transition 12: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02352, score=0.5286
+Spacing 16, width 20, transition 18: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02311, score=0.6538
+Spacing 20, width 25, transition 8: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02429, score=0.5550
+Spacing 20, width 25, transition 12: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02348, score=0.5325
+Spacing 20, width 25, transition 18: overlaps=0, inside samples=0, max penetration=0.000, roughness=0.02309, score=0.6567
+
+===== SELECTED CANDIDATE =====
+Regional spacing: 16 mm
+Basis width: 20 mm
+Transition width: 12 mm
+Skull overlap pairs: 0
+Inside samples: 0
+Maximum sampled penetration: 0.000 mm
+Non-adjacent self-overlap pairs: 0
+Connected components: 1
+Non-manifold edges: 0
+Degenerate faces: 0
+V27 curvature residual: 0.022814 mm
+V28 curvature residual: 0.023520 mm
+Central outer target RMS: 0.000 mm
+Central inner target RMS: 0.000 mm
+Minimum directional depth: 0.979 mm
+Median directional depth: 5.153 mm
+Normal thickness samples: 32290
+Volume: 50231.51 mm3
+Estimated titanium mass: 222.53 g
+Mirrored skull transformation: UNCHANGED
+Perforations: NONE
+Thickness percentile 0: 0.351 mm
+Thickness percentile 5: 1.179 mm
+Thickness percentile 25: 4.427 mm
+Thickness percentile 50: 5.049 mm
+Thickness percentile 75: 5.384 mm
+Thickness percentile 95: 6.107 mm
+Thickness percentile 100: 19.305 mm
+Median flange gap: 0.300 mm
+95th percentile flange gap: 0.536 mm
+Basic geometry gate: PASS
+Visual contour and clinical suitability: NOT VERIFIED

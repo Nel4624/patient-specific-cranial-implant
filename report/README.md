@@ -15,3 +15,9 @@ Suggested final structure (adapt to the supplied report rubric):
 12. Conclusion and references
 
 **Reporting rule:** Distinguish planned, simulated and physically tested work. Cite independently verified sources, preserve traceability, and meet any competition/university disclosure rules.
+
+## Submitted report (15 December 2026)
+- [Full engineering report (PDF)](Nelufer_Raji_Cranioplasty_Implant_Report.pdf)
+- [Condensed submission (PDF)](Nelufer_Raji_Cranioplasty_Implant_Report_Condensed.pdf)
+
+These describe the V17-stage submission. Post-submission work (V18–V30C) is documented in [`../docs/12_post_submission_development_2026-12-16.md`](../docs/12_post_submission_development_2026-12-16.md).

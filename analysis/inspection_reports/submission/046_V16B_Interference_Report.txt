@@ -1,0 +1,22 @@
+
+===== V16B INTERFERENCE REPORT =====
+
+Surface overlap pairs: 3432
+Affected implant faces: 894
+Total implant faces: 10578
+
+Total surface area: 27264.91 mm2
+Affected face area: 5305.87 mm2
+
+Affected face area percentage:
+19.460%
+
+Non-manifold edges: 0
+Boundary edges: 0
+Connected components: 1
+
+Implant volume: 19739.50 mm3
+
+Original implant modified: NO
+
+====================================

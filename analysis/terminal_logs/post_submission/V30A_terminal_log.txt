@@ -1,0 +1,32 @@
+00:00.567  blend            | Read blend: "<project>/Skull_Mesh_Optimisation_V30_REVIEW_REQUIRED.blend"
+===== V30A LOCAL MESH REPAIR =====
+Initial self-overlap pairs: 25
+Initial volume: 27339.543 mm3
+Tolerance 0.001 mm: self pairs=23, degenerate=1, nonmanifold=0, skull overlaps=0, volume change=0.00000%, sampled deviation=0.00022 mm, pass=False
+Tolerance 0.005 mm: self pairs=16, degenerate=1, nonmanifold=0, skull overlaps=0, volume change=0.00000%, sampled deviation=0.00090 mm, pass=False
+Tolerance 0.010 mm: self pairs=14, degenerate=1, nonmanifold=0, skull overlaps=0, volume change=0.00001%, sampled deviation=0.00420 mm, pass=False
+
+===== SELECTED V30A RESULT =====
+Repair tolerance: 0.010 mm
+Connected components: 1
+Non-manifold edges: 0
+Degenerate faces: 1
+Self-overlap pairs: 14
+Skull overlap pairs: 0
+Sampled penetrating vertices: 0
+Clear hole centre axes: 116/116
+Blocked hole axes: []
+Nominal projected ligament: 3.000 mm
+Volume: 27339.540 mm3
+Estimated titanium mass: 121.114 g
+Geometry screening gate: FAIL
+Actual minimum 3D ligament: NOT VERIFIED
+Full hole aperture: NOT VERIFIED
+Post-perforation thickness: NOT VERIFIED
+Mechanical performance: NOT VERIFIED
+Clinical suitability: NOT VERIFIED
+Info: Saved as "Skull_Mesh_Optimisation_V30A_REVIEW_REQUIRED.blend"
+SAVED: <project>/Skull_Mesh_Optimisation_V30A_REVIEW_REQUIRED.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

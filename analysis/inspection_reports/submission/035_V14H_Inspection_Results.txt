@@ -1,0 +1,23 @@
+
+===== V14H BONE INTERFERENCE MAP =====
+
+FLANGE
+
+Total triangles: 12480
+Intersecting triangles: 221
+Intersecting triangle fraction: 1.77%
+
+IMPLANT
+
+Total triangles: 17184
+Intersecting triangles: 659
+Intersecting triangle fraction: 3.83%
+
+Red: detected bone surface intersection
+Gold: remaining flange
+Teal: remaining implant
+
+Original geometry modified: NO
+Penetration depth measured: NO
+
+======================================

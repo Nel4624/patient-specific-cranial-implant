@@ -1,0 +1,27 @@
+
+===== V14G INTERFACE INSPECTION =====
+
+Flange / implant triangle pairs:
+1428
+
+Flange / skull triangle pairs:
+1176
+
+Implant / skull triangle pairs:
+2458
+
+Minimum flange-to-implant distance:
+0.000 mm
+
+Maximum flange-to-implant distance:
+7.956 mm
+
+Flange vertices within 0.5 mm of implant:
+879 / 6240
+
+Scene unit scale:
+0.0010000000474974513
+
+Geometry modified: NO
+
+=====================================

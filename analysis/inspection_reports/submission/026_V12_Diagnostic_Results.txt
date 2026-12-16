@@ -1,0 +1,9 @@
+V12 GEOMETRY CHECK
+----------------------------------------
+V12_Hexagonal_Base: Raw=8262, Evaluated=8262 [OK]
+V12_Tab_01: Raw=164, Evaluated=772 [OK]
+V12_Tab_02: Raw=0, Evaluated=0 [EMPTY]
+V12_Tab_03: Raw=165, Evaluated=696 [OK]
+V12_Tab_04: Raw=169, Evaluated=712 [OK]
+V12_Tab_05: Raw=167, Evaluated=665 [OK]
+V12_Tab_06: Raw=164, Evaluated=756 [OK]

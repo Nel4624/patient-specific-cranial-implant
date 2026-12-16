@@ -1,0 +1,23 @@
+===== V17 RAISED FLANGE TRIAL =====
+Offset 2.0 mm | Pairs 3658 | Components 1 | Nonmanifold 0 | Degenerate 0 | Volume 23639.03 mm3
+Offset 1.5 mm | Pairs 3337 | Components 1 | Nonmanifold 0 | Degenerate 0 | Volume 23443.71 mm3
+Offset 1.0 mm | Pairs 2745 | Components 1 | Nonmanifold 0 | Degenerate 12 | Volume 23211.66 mm3
+Offset 2.5 mm | Pairs 3031 | Components 1 | Nonmanifold 0 | Degenerate 0 | Volume 23773.98 mm3
+Offset 3.0 mm | Pairs 2373 | Components 1 | Nonmanifold 0 | Degenerate 0 | Volume 23855.18 mm3
+Offset 0.5 mm | Pairs 2297 | Components 1 | Nonmanifold 0 | Degenerate 0 | Volume 23013.90 mm3
+Offset 0.0 mm | Pairs 2777 | Components 2 | Nonmanifold 0 | Degenerate 0 | Volume 22901.60 mm3
+
+===== SELECTED CANDIDATE =====
+Status: BASIC TOPOLOGY PASS
+Offset: 0.5 mm
+Intersection pairs: 2297
+Connected components: 1
+Non-manifold edges: 0
+Degenerate faces: 0
+Volume: 23013.90 mm3
+
+Original designs preserved: YES
+Flange rigidly translated: YES
+Minimum wall thickness verified: NO
+Structural validation: NO
+================================

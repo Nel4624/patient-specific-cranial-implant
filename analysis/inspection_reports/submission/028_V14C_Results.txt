@@ -1,0 +1,8 @@
+V14C SURFACE CORRECTION
+======================
+Vertices: 720
+Skull ray hits: 720
+Nominal clearance: 0.5 mm
+Maximum displacement: 1.373 mm
+Corrections exceeding limit: 0
+Status: Generated - inspection required

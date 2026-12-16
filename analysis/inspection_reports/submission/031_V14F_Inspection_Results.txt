@@ -1,0 +1,12 @@
+
+===== V14F INSPECTION =====
+
+Vertices: 6240
+Faces: 6240
+Non-manifold edges: 0
+Boundary edges: 0
+Degenerate faces: 0
+Signed volume: 4876.46 mm3
+
+Geometry displacement: 0 mm
+===========================

@@ -1,0 +1,33 @@
+
+===== V16D RECONSTRUCTION REPORT =====
+
+Nominal directional flange thickness: 2.5 mm
+Nominal directional clearance: 0.3 mm
+
+FLANGE MAPPING
+Successfully mapped vertices: 829
+Fallback vertices: 193
+Flange non-manifold edges: 0
+
+BOOLEAN UNION
+Status: APPLIED
+
+ANATOMICAL INTERFERENCE
+Intersection pairs: 2777
+Affected faces: 740
+Affected face area: 15.008%
+
+GEOMETRY
+Volume: 22901.60 mm3
+Non-manifold edges: 0
+Boundary edges: 0
+Degenerate faces: 0
+Connected components: 2
+
+Original designs preserved: YES
+Minimum wall thickness verified: NO
+Self-intersections verified: NO
+Fixation holes generated: NO
+Structural validation: NO
+
+======================================
